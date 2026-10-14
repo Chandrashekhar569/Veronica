@@ -1,0 +1,44 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "veronica-ui",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "cwd": "UI",
+      "port": 8080
+    },
+    {
+      "name": "veronica-ui-alt",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "dev",
+        "--port",
+        "8091",
+        "--strictPort"
+      ],
+      "cwd": "UI",
+      "port": 8091
+    },
+    {
+      "name": "interview-api",
+      "runtimeExecutable": ".venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "interview_api.py"
+      ],
+      "port": 8770
+    },
+    {
+      "name": "autopilot-api",
+      "runtimeExecutable": ".venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "content_autopilot.py"
+      ],
+      "port": 8771
+    }
+  ]
+}

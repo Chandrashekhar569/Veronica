@@ -1,0 +1,44 @@
+{
+  "last_session": "2026-10-13T00:01:20.230434",
+  "total_applied": 0,
+  "total_skipped": 2,
+  "total_errors": 0,
+  "applications": [
+    {
+      "job_title": "Director Generative AI",
+      "company": "",
+      "url": "https://www.naukri.com/job-listings-director-generative-ai-erm-placement-services-surat-15-to-21-years-310826922596",
+      "match_score": 45,
+      "status": "skipped",
+      "message": "Low match (45): Strong technical alignment in GenAI/RAG/Python, but significant mismatch in domain (Textile vs Banking/Insurance) and seniority level (Individual Contributor vs Director/Top Management).",
+      "timestamp": "2026-10-12T23:59:06.555719"
+    },
+    {
+      "job_title": "Data Scientist Associate",
+      "company": "",
+      "url": "https://www.naukri.com/job-listings-data-scientist-associate-parangat-technologies-mumbai-surat-3-to-6-years-051026018027",
+      "match_score": 82,
+      "status": "needs_user",
+      "message": "Not applied: the form asks \"How many years of experience do you have in Machine Learning and in building advanced Data Visualizations? Mention exp for both\", which your CV and profile do not answer, so nothing was guessed. Tell Veronica the answer and it will be used next time.",
+      "timestamp": "2026-10-12T23:59:43.489566"
+    },
+    {
+      "job_title": "AI/ML & Data Science Trainer / Faculty",
+      "company": "",
+      "url": "https://www.naukri.com/job-listings-ai-ml-data-science-trainer-faculty-red-white-skill-education-valsad-ahmedabad-surat-1-to-4-years-021026010546",
+      "match_score": 45,
+      "status": "skipped",
+      "message": "Low match (45): Strong technical overlap in Python, SQL, and GenAI, but the role is a junior-level teaching position (2-3 years exp) with a salary range significantly below the candidate's 7-year seniority and likely market value.",
+      "timestamp": "2026-10-12T23:59:57.020875"
+    },
+    {
+      "job_title": "Fullstack Developer",
+      "company": "",
+      "url": "https://www.naukri.com/job-listings-fullstack-developer-blue-data-consulting-and-it-services-surat-1-to-3-years-210926023551",
+      "match_score": 65,
+      "status": "needs_user",
+      "message": "Not applied: the form asks \"How many years of experience do you have in Full Stack Development?\", which your CV and profile do not answer, so nothing was guessed. Tell Veronica the answer and it will be used next time.",
+      "timestamp": "2026-10-13T00:01:14.031804"
+    }
+  ]
+}

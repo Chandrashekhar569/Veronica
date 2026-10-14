@@ -1,0 +1,201 @@
+{
+  "at": "2026-10-08T01:36:57",
+  "company_brief": "Google is a global technology leader whose products span search, advertising, cloud services, and cutting‑edge AI platforms such as Gemini and Vertex AI.  Its engineering culture emphasizes moving research breakthroughs into production at massive scale, requiring deep collaboration between researchers, software engineers, and site‑reliability teams.  AI Engineers at Google operate at the intersection of deep‑learning research and ultra‑high‑scale systems engineering, building and optimizing infrastructure that serves billions of users.  The environment rewards rigorous performance standards, cross‑team coordination, and a commitment to shipping reliable, low‑latency AI services.",
+  "process": [
+    "Round 1 – Coding/DSA screen: candidates solve algorithmic problems on a whiteboard or shared doc, testing data‑structures, complexity analysis, and clean code.",
+    "Round 2 – Research & Reasoning Knowledge (RRK) or ML fundamentals: interviewers probe machine‑learning theory, statistics, and the ability to derive equations on the spot.",
+    "Round 3 – ML System‑Design / AI System‑Design: candidates design large‑scale AI pipelines (e.g., Retrieval‑Augmented Generation, real‑time recommendation) and discuss trade‑offs in latency, compute, and reliability.",
+    "Round 4 – Behavioral/Googleyness: assess collaboration, communication, and alignment with Google’s culture through experience‑based questions.",
+    "Round 5 – Hiring Committee review: a cross‑functional panel evaluates the candidate’s overall performance across technical and behavioral dimensions."
+  ],
+  "focus_areas": [
+    "Core data structures and algorithmic problem solving",
+    "Machine‑learning fundamentals (bias‑variance, regularization, gradient descent)",
+    "Large‑scale AI system design (RAG pipelines, vector search, real‑time recommendation)",
+    "Production engineering on TPUs, Vertex AI, and distributed cloud infrastructure",
+    "Natural language processing, generative AI, and multi‑agent systems",
+    "Model evaluation, optimization, and privacy‑preserving inference",
+    "Behavioral competencies and cross‑team collaboration"
+  ],
+  "questions": [
+    {
+      "question": "Given N CPUs and the execution time for M tasks, find the minimum time required to complete all tasks assuming each CPU executes one task at a time with no cooldown.",
+      "type": "coding",
+      "topic": "scheduling / algorithmic optimization",
+      "source_title": "Google AI Engineer Interview Questions & Guide 2026 | Dataford",
+      "source_url": "https://dataford.io/interview-guides/google/ai-engineer"
+    },
+    {
+      "question": "Given an N × M grid of dots, calculate the total number of valid unlock patterns of length at least L where you can move in 8 directions and cannot jump over unvisited dots.",
+      "type": "coding",
+      "topic": "graph traversal / combinatorial counting",
+      "source_title": "Google AI Engineer Interview Questions & Guide 2026 | Dataford",
+      "source_url": "https://dataford.io/interview-guides/google/ai-engineer"
+    },
+    {
+      "question": "Given a log list of events containing messages and timestamps, extract the most frequent event and return all associated timestamps; then maintain the most frequent event in real time over a sliding window of the latest N events.",
+      "type": "coding",
+      "topic": "hash maps / streaming algorithms",
+      "source_title": "Google AI Engineer Interview Questions & Guide 2026 | Dataford",
+      "source_url": "https://dataford.io/interview-guides/google/ai-engineer"
+    },
+    {
+      "question": "Construct a balanced binary search tree or graph from a sorted array subject to specific height and structural constraints.",
+      "type": "coding",
+      "topic": "tree construction",
+      "source_title": "Google AI Engineer Interview Questions & Guide 2026 | Dataford",
+      "source_url": "https://dataford.io/interview-guides/google/ai-engineer"
+    },
+    {
+      "question": "Given a directed graph representing sub‑tasks, compute the topological sort and perform an in‑place traversal of an N‑ary tree node architecture.",
+      "type": "coding",
+      "topic": "graph algorithms / tree traversal",
+      "source_title": "Google AI Engineer Interview Questions & Guide 2026 | Dataford",
+      "source_url": "https://dataford.io/interview-guides/google/ai-engineer"
+    },
+    {
+      "question": "Explain a Retrieval‑Augmented Generation (RAG) pipeline: document chunking, embedding generation, vector store selection, context retrieval, and response synthesis.",
+      "type": "system_design",
+      "topic": "RAG architecture",
+      "source_title": "Google AI Engineer Interview Questions & Guide 2026 | Dataford",
+      "source_url": "https://dataford.io/interview-guides/google/ai-engineer"
+    },
+    {
+      "question": "Design a real‑time recommendation system (e.g., for news or video) that can serve billions of users with low latency.",
+      "type": "system_design",
+      "topic": "real‑time recommendation",
+      "source_title": "Google AI Engineer Interview Questions & Guide 2026 | Dataford",
+      "source_url": "https://dataford.io/interview-guides/google/ai-engineer"
+    },
+    {
+      "question": "Secure Google Gemini in a customer onboarding assistant.",
+      "type": "behavioral",
+      "topic": "security / model hardening",
+      "source_title": "Google AI Interview Questions (2026) — Deep Answers ...",
+      "source_url": "https://aiinterviewquestion.com/google-ai-interview-questions"
+    },
+    {
+      "question": "Junior security interview question on Google Gemini within Model Providers.",
+      "type": "behavioral",
+      "topic": "security fundamentals",
+      "source_title": "Google AI Interview Questions (2026) — Deep Answers ...",
+      "source_url": "https://aiinterviewquestion.com/google-ai-interview-questions"
+    },
+    {
+      "question": "Production incident: Google Gemini outage in a compliance review automation system.",
+      "type": "behavioral",
+      "topic": "incident response",
+      "source_title": "Google AI Interview Questions (2026) — Deep Answers ...",
+      "source_url": "https://aiinterviewquestion.com/google-ai-interview-questions"
+    },
+    {
+      "question": "Mid‑Level conceptual interview question on Google Gemini within Model Providers.",
+      "type": "behavioral",
+      "topic": "model architecture concepts",
+      "source_title": "Google AI Interview Questions (2026) — Deep Answers ...",
+      "source_url": "https://aiinterviewquestion.com/google-ai-interview-questions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google AI Engineer Interview Experience & Questions",
+      "url": "https://www.glassdoor.com/Interview/Google-AI-Engineer-Interview-Questions-EI_IE9079.0,6_KO7,18.htm",
+      "snippet": "Feb 16, 2026 · 8 Google AI Engineer interview questions and 8 interview reviews. Free interview details posted anonymously by Google interview candidates."
+    },
+    {
+      "title": "Google Interview Experience & Questions (2026) | Glassdoor",
+      "url": "https://www.glassdoor.com/Interview/Google-Interview-Questions-E9079.htm",
+      "snippet": "3 days ago · Google interview details: 26444 interview questions and 26170 interview reviews posted anonymously by Google interview candidates."
+    },
+    {
+      "title": "Google Machine Learning Engineer Interview Experience ...",
+      "url": "https://www.glassdoor.com/Interview/Google-Machine-Learning-Engineer-Interview-Questions-EI_IE9079.0,6_KO7,32.htm",
+      "snippet": "Jul 17, 2026 · 44 Google Machine Learning Engineer interview questions and 43 interview reviews. Free interview details posted anonymously by Google interview candidates."
+    },
+    {
+      "title": "Google Engineer Interview Experience & Questions | Glassdoor",
+      "url": "https://www.glassdoor.com/Interview/Google-Engineer-Interview-Questions-EI_IE9079.0,6_KO7,15.htm",
+      "snippet": "Jul 16, 2026 · 115 Google Engineer interview questions and 117 interview reviews. Free interview details posted anonymously by Google interview candidates."
+    },
+    {
+      "title": "Google DeepMind Interview Experience & Questions (2026)",
+      "url": "https://www.glassdoor.com/Interview/Google-DeepMind-Interview-Questions-E1596815.htm",
+      "snippet": "Sep 16, 2026 · Google DeepMind interview details: 267 interview questions and 240 interview reviews posted anonymously by Google DeepMind interview candidates."
+    },
+    {
+      "title": "Google AI Engineer Interview Questions & Guide 2026 | Dataford",
+      "url": "https://dataford.io/interview-guides/google/ai-engineer",
+      "snippet": "Sep 25, 2026 · Unlock your potential as an AI Engineer at Google! Discover insider tips, key interview questions, and process insights to excel in your application."
+    },
+    {
+      "title": "Google AI Engineer Guide (2026): Job, Salary & Interviews",
+      "url": "https://www.datainterview.com/blog/google-ai-engineer-interview",
+      "snippet": "Mar 16, 2026 · Looking for Google AI Engineer jobs? Get the ultimate 2026 guide on the Google AI Engineer interview, salary benchmarks, levels, and real interview questions."
+    },
+    {
+      "title": "Google AI Interview Questions (2026) — Deep Answers ...",
+      "url": "https://aiinterviewquestion.com/google-ai-interview-questions",
+      "snippet": "Prepare with google ai interview questions and deep explanations. TL;DR answers, examples, diagrams, and follow-ups for AI engineering loops."
+    },
+    {
+      "title": "Google Artificial Intelligence Engineer Interview Prep",
+      "url": "https://interviewkickstart.com/blogs/companies/google-ai-engineer-interview-prep",
+      "snippet": "Dec 17, 2025 · If you are preparing for a Google artificial intelligence engineer tech interview, check out our technical interview checklist, interview questions page, and salary negotiation ebook to get interview-ready!"
+    },
+    {
+      "title": "How I Passed 2026 Google Machine Learning Engineer Interview",
+      "url": "https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/",
+      "snippet": "Feb 12, 2026 · In this article, I’ll walk through my entire Google machine learning engineer interview experience—from preparation to the actual interview rounds. I’ll share what strategies helped me the most, the mistakes I made along the way, and the resources that ultimately made a difference."
+    },
+    {
+      "title": "Ai Engineer Interview Questions - Glassdoor",
+      "url": "https://www.glassdoor.com/Interview/ai-engineer-interview-questions-SRCH_KO0,11.htm",
+      "snippet": "Mar 29, 2019 · 789 Ai Engineer interview questions and interview reviews, shared anonymously by interview candidates. Get ready for your next interview."
+    },
+    {
+      "title": "50+ AI Engineer Interview Questions in 2026 (Real Questions ...",
+      "url": "https://jobsbyculture.com/blog/ai-engineer-interview-questions-2026",
+      "snippet": "50+ AI engineer interview questions actually being asked in 2026 — RAG, evals, agents, LLM internals, system design, and behavioral. Real questions from frontier labs and applied AI teams, with the answers strong candidates are giving."
+    },
+    {
+      "title": "Google AI Engineer Interview Guide (2026): Rounds, Questions ...",
+      "url": "https://www.interviewquery.com/guides/google-ai-engineer",
+      "snippet": "See what candidates report about Google's AI Engineer interview: coding, RRK, and AI system design rounds, typical timeline, and 2026 salary estimates."
+    },
+    {
+      "title": "Google AI Engineer Interview: DSA, ML System Design, and the ...",
+      "url": "https://aiinterviewtraining.com/blog/google-ai-engineer-interview-guide",
+      "snippet": "Jul 12, 2026 · A round-by-round walkthrough of the Google AI engineer and ML engineer loop: the full SWE-level DSA bar written in a bare doc, the ML system-design round that decides senior outcomes, Googleyness, and the hiring committee that never met you."
+    },
+    {
+      "title": "Google Interview Process 2026: Rounds, Timeline & Prep",
+      "url": "https://ophyai.com/blog/company-guides/google-interview-guide",
+      "snippet": "Jan 16, 2026 · Turn the rounds in this guide into a mock interview and tighten your stories before the real loop. The first session is free, up to 15 minutes. Prepare concise notes for behavioral, technical, and follow-up questions before the next round. Keep your resume, target role, company notes, and interview practice in one account. Last updated: July 2026."
+    },
+    {
+      "title": "Google Interview Process: Rounds, Timeline & Levels (2026)",
+      "url": "https://www.amigohelp.ai/blog/google-interview-process-explained/",
+      "snippet": "Jul 31, 2026 · How Google's loop works: phone screens, onsite rounds, the four attributes you're scored on, hiring committee, team matching, and why the timeline runs long. Google's process is unusual in one specific way: the people who interview you do not decide whether you are hired."
+    },
+    {
+      "title": "40+ Most Common AI Engineer Interview Questions (+tips, prep)",
+      "url": "https://igotanoffer.com/en/advice/ai-engineer-interview",
+      "snippet": "May 4, 2026 · Learn all about AI engineer interview questions in this guide. We show you the types of questions you can get, expert insights on what you need to know to stand out as an AI engineer candidate, and tips on how to prepare."
+    },
+    {
+      "title": "75 AI Engineer Interview Questions & Answers [2026]",
+      "url": "https://digitaldefynd.com/IQ/ai-engineer-interview-questions/",
+      "snippet": "This Digital Defynd guide brings together 75 AI Engineer interview questions, including 60 questions with answers and 15 additional practice questions, progressing from foundational knowledge to advanced technical and behavioral scenarios."
+    },
+    {
+      "title": "50 AI Engineer Interview Questions: 2026 LLM Guide",
+      "url": "https://letsdatascience.com/blog/50-llm-and-ai-engineer-interview-questions-for-2026",
+      "snippet": "Mar 18, 2026 · Master 50 essential LLM and AI Engineer interview questions for 2026. Learn production RAG, DPO vs PPO, agentic systems, and transformer architecture depth."
+    },
+    {
+      "title": "Top 50 AI Engineer Interview Questions and Answers (2026)",
+      "url": "https://www.interviewcoder.co/blog/ai-engineer-interview-questions",
+      "snippet": "May 29, 2026 · This guide is 50 real questions across those five clusters, each with a two-sentence answer and the signal the interviewer is grading. Use it as a triage tool, not a textbook."
+    }
+  ]
+}

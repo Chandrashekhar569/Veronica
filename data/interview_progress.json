@@ -1,0 +1,50 @@
+{
+    "role": "AI/ML Engineer",
+    "total_interviews": 18,
+    "total_questions": 3,
+    "avg_score": 25.0,
+    "streak_days": 2,
+    "last_session_date": "2026-10-09",
+    "books_progress": {
+        "llm": {
+            "total_chapters": 16,
+            "completed_chapters": [],
+            "current_chapter": 1,
+            "chapter_scores": {},
+            "questions_asked": 0,
+            "weak_topics": []
+        }
+    },
+    "skill_map": {
+        "machine_learning": 0,
+        "deep_learning": 24,
+        "nlp": 0,
+        "computer_vision": 0,
+        "statistics": 0,
+        "python_coding": 0
+    },
+    "question_history": [
+        {
+            "date": "2026-10-08T00:51:19.482394",
+            "book": "llm",
+            "question": "What is the basic attention mechanism and how does it differ from traditional RNNs?",
+            "score": 15,
+            "rating": "needs_improvement"
+        },
+        {
+            "date": "2026-10-08T00:51:26.329714",
+            "book": "llm",
+            "question": "Pehla sawal, basic attention mechanism kya hota hai, aur ye traditional RNNs se kaise alag hai? Apna answer details mein dijiyega.",
+            "score": 45,
+            "rating": "needs_improvement"
+        },
+        {
+            "date": "2026-10-11T00:18:15.959607",
+            "book": "General Software Development",
+            "question": "Because I know everything about the development, how to develop a AI. And... Can you give me a specific example of an AI project you've worked on or a complex challenge you solved? That'll help me und",
+            "score": 15,
+            "rating": "needs_improvement"
+        }
+    ],
+    "weak_topics": []
+}

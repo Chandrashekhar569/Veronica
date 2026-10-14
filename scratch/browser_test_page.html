@@ -1,0 +1,15 @@
+<!doctype html>
+<html><body style="font-family:sans-serif">
+<h1 id="status">idle</h1>
+<form id="search" role="search" onsubmit="document.getElementById('status').textContent='searched:'+q.value;return false">
+  <input id="q" name="q" placeholder="Search"><button>Search</button>
+</form>
+<form id="apply" onsubmit="document.getElementById('status').textContent='APPLIED';return false">
+  <input id="name" placeholder="Your name"><input type="password" id="pw" placeholder="Password">
+  <button>Submit application</button>
+</form>
+<canvas id="c" width="200" height="80" style="border:1px solid #000"
+  onclick="document.getElementById('status').textContent='canvas:'+event.offsetX+','+event.offsetY"></canvas>
+<div id="hov" onmouseenter="document.getElementById('status').textContent='hovered'">Hover me</div>
+<a href="about:blank#newtab" target="_blank">Open new tab</a>
+</body></html>

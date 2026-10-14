@@ -1,0 +1,66 @@
+{
+    "contacts": [
+        {
+            "name": "Komal",
+            "email": "komal@example.com",
+            "phone": "+918948102366",
+            "nickname": [
+                "komal",
+                "komale"
+            ]
+        },
+        {
+            "name": "Chandrashekhar",
+            "email": "chandrashekhar130697@gmail.com",
+            "phone": "+919876543210",
+            "nickname": [
+                "chandra",
+                "shekhar",
+                "me",
+                "myself"
+            ]
+        },
+        {
+            "name": "Girlfriend",
+            "email": "gf@example.com",
+            "phone": "+918948102366",
+            "nickname": [
+                "gf",
+                "girlfriend",
+                "babe",
+                "love",
+                "partner"
+            ]
+        },
+        {
+            "name": "Rahul",
+            "email": "rahul@example.com",
+            "phone": "+919876543211",
+            "nickname": [
+                "rahul",
+                "friend"
+            ]
+        },
+        {
+            "name": "Boss",
+            "email": "boss@example.com",
+            "phone": "+919876543212",
+            "nickname": [
+                "boss",
+                "manager",
+                "sir"
+            ]
+        },
+        {
+            "name": "Manjeet",
+            "email": "manjeet@example.com",
+            "phone": null,
+            "nickname": [
+                "manjeet",
+                "manjeetsir",
+                "manjeet sir",
+                "sir manjeet"
+            ]
+        }
+    ]
+}

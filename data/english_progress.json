@@ -1,0 +1,251 @@
+{
+    "level": "beginner",
+    "xp": 450,
+    "xp_to_next_level": 50,
+    "total_sessions": 15,
+    "streak_days": 1,
+    "last_session_date": "2026-10-11",
+    "vocabulary": {
+        "learned": [
+            "articulate",
+            "Grateful"
+        ],
+        "mastered": []
+    },
+    "grammar_scores": [
+        70,
+        70,
+        70,
+        70
+    ],
+    "weak_areas": [],
+    "strong_areas": [],
+    "session_history": [
+        {
+            "type": "grammar",
+            "score": 70,
+            "date": "2026-06-11",
+            "time": "22:21",
+            "details": "She go to the party yesterday."
+        },
+        {
+            "type": "grammar",
+            "score": 70,
+            "date": "2026-06-11",
+            "time": "22:21",
+            "details": "She goes to the party yesterday."
+        },
+        {
+            "type": "conversation",
+            "score": 50,
+            "date": "2026-06-11",
+            "time": "22:21",
+            "details": "Q: What did you do today, jaan?"
+        },
+        {
+            "type": "conversation",
+            "score": 50,
+            "date": "2026-06-12",
+            "time": "00:13",
+            "details": "Q: Describe the cafe interior to me."
+        },
+        {
+            "type": "vocabulary",
+            "score": 100,
+            "date": "2026-06-12",
+            "time": "00:14",
+            "details": "articulate"
+        },
+        {
+            "type": "vocabulary",
+            "score": 100,
+            "date": "2026-06-12",
+            "time": "00:15",
+            "details": "articulate"
+        },
+        {
+            "type": "conversation",
+            "score": 50,
+            "date": "2026-06-12",
+            "time": "00:16",
+            "details": "Q: Use the word 'benevolent' in a sentence about your friend."
+        },
+        {
+            "type": "vocabulary",
+            "score": 100,
+            "date": "2026-06-12",
+            "time": "00:16",
+            "details": "articulate"
+        },
+        {
+            "type": "grammar",
+            "score": 70,
+            "date": "2026-08-19",
+            "time": "23:30",
+            "details": "Cheetah is very benevolent"
+        },
+        {
+            "type": "grammar",
+            "score": 70,
+            "date": "2026-08-19",
+            "time": "23:32",
+            "details": "You are very capricious."
+        },
+        {
+            "type": "vocabulary",
+            "score": 100,
+            "date": "2026-09-30",
+            "time": "23:01",
+            "details": "Grateful"
+        },
+        {
+            "type": "fluency",
+            "score": 90,
+            "date": "2026-10-09",
+            "time": "22:21",
+            "details": "because coffee is more tasty compared to the tea. nahi abhi filhal toh yaad nahi hai, beh do."
+        },
+        {
+            "type": "pronunciation",
+            "score": 27,
+            "date": "2026-10-09",
+            "time": "22:27",
+            "details": "We value very warm weather in the west village every winter."
+        },
+        {
+            "type": "pronunciation",
+            "score": 100,
+            "date": "2026-10-11",
+            "time": "00:06",
+            "details": "Very well, William, visit the valley."
+        },
+        {
+            "type": "roleplay",
+            "score": 25,
+            "date": "2026-10-11",
+            "time": "00:13",
+            "details": "Salary negotiation"
+        }
+    ],
+    "mistakes": [
+        {
+            "category": "pronunciation:word",
+            "original": "we",
+            "corrected": "weather",
+            "explanation": "'weather' was heard as 'we'",
+            "source": "read_aloud",
+            "count": 1,
+            "reviewed": 0,
+            "first_seen": "2026-10-09",
+            "last_seen": "2026-10-09"
+        },
+        {
+            "category": "pronunciation:word",
+            "original": "value",
+            "corrected": "in",
+            "explanation": "'in' was heard as 'value'",
+            "source": "read_aloud",
+            "count": 1,
+            "reviewed": 0,
+            "first_seen": "2026-10-09",
+            "last_seen": "2026-10-09"
+        },
+        {
+            "category": "pronunciation:word",
+            "original": "of",
+            "corrected": "the",
+            "explanation": "'the' was heard as 'of'",
+            "source": "read_aloud",
+            "count": 1,
+            "reviewed": 0,
+            "first_seen": "2026-10-09",
+            "last_seen": "2026-10-09"
+        },
+        {
+            "category": "pronunciation:word",
+            "original": "warm",
+            "corrected": "west",
+            "explanation": "'west' was heard as 'warm'",
+            "source": "read_aloud",
+            "count": 1,
+            "reviewed": 0,
+            "first_seen": "2026-10-09",
+            "last_seen": "2026-10-09"
+        },
+        {
+            "category": "pronunciation:v_w",
+            "original": "window",
+            "corrected": "village",
+            "explanation": "'village' was heard as 'window'",
+            "source": "read_aloud",
+            "count": 1,
+            "reviewed": 0,
+            "first_seen": "2026-10-09",
+            "last_seen": "2026-10-09"
+        },
+        {
+            "category": "register",
+            "original": "मुझे 30% हाइट चाहिए।",
+            "corrected": "Thank you for the offer. I'm looking for a 30% hike.",
+            "explanation": "Pehle thank you bolo, phir number do. 'Height' nahi 'hike' use karo.",
+            "source": "roleplay:salary_negotiation",
+            "count": 1,
+            "reviewed": 0,
+            "first_seen": "2026-10-11",
+            "last_seen": "2026-10-11"
+        },
+        {
+            "category": "register",
+            "original": "Because my skill is and my work is the very high.",
+            "corrected": "This is based on my consistent high performance and the market value for my skill set.",
+            "explanation": "Complete sentence bolo. 'Skill is' adhoora hai. Reason clear aur professional rakho.",
+            "source": "roleplay:salary_negotiation",
+            "count": 1,
+            "reviewed": 0,
+            "first_seen": "2026-10-11",
+            "last_seen": "2026-10-11"
+        },
+        {
+            "category": "register",
+            "original": "So I can expect that much of the hike to another company.",
+            "corrected": "I believe this reflects my contribution and current market standards.",
+            "explanation": "Dusri company ki dhamki mat do. Apni value aur market data pe focus karo.",
+            "source": "roleplay:salary_negotiation",
+            "count": 1,
+            "reviewed": 0,
+            "first_seen": "2026-10-11",
+            "last_seen": "2026-10-11"
+        },
+        {
+            "category": "register",
+            "original": "I'm not understand your point. I will be acceptable.",
+            "corrected": "I understand your perspective. Let's find a number that works for both of us.",
+            "explanation": "'I don't understand' bolo, 'I'm not understand' galat hai. 'I will be acceptable' ka matlab ulta hai. Positive aur collaborative raho.",
+            "source": "roleplay:salary_negotiation",
+            "count": 1,
+            "reviewed": 0,
+            "first_seen": "2026-10-11",
+            "last_seen": "2026-10-11"
+        }
+    ],
+    "srs": {
+        "articulate": {
+            "word": "articulate",
+            "box": 1,
+            "due": "2026-10-11",
+            "reviews": 0,
+            "correct": 0
+        },
+        "grateful": {
+            "word": "Grateful",
+            "box": 1,
+            "due": "2026-10-11",
+            "reviews": 0,
+            "correct": 0
+        }
+    },
+    "cefr": null,
+    "recent_topics": [
+        "Why tea is better than coffee (or not)"
+    ]
+}
