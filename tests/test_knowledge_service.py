@@ -10,7 +10,7 @@ import types
 
 import pytest
 
-import knowledge_service as ks
+from veronica.learning import knowledge_service as ks
 
 
 # ---------------------------------------------------------------------------

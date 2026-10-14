@@ -4,7 +4,7 @@ from datetime import date
 
 import pytest
 
-import shorts_service as s
+from veronica.content import shorts_service as s
 
 
 @pytest.fixture(autouse=True)
@@ -71,7 +71,7 @@ def test_configure_rejects_bad_visibility():
 
 
 def test_seed_profile_copies_logins_but_not_caches_or_locks(tmp_path, monkeypatch):
-    import browser_service as bs
+    from veronica.integrations import browser_service as bs
 
     main = tmp_path / "main"
     (main / "Default" / "Cache").mkdir(parents=True)

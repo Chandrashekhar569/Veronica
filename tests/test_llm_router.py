@@ -7,7 +7,7 @@ Every provider call is stubbed. No network traffic, no API keys required.
 
 import pytest
 
-import llm_router
+from veronica.core import llm_router
 
 
 @pytest.fixture(autouse=True)

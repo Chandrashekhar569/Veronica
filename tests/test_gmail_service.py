@@ -7,7 +7,7 @@ import time inside each test.
 
 import pytest
 
-import gmail_service as gs
+from veronica.integrations import gmail_service as gs
 
 
 # ---------------------------------------------------------------------------
@@ -102,7 +102,9 @@ def gmail_env(tmp_path, monkeypatch):
     import sys
     import types
 
-    monkeypatch.setattr(gs, "_PROJECT_DIR", tmp_path)
+    monkeypatch.setattr(gs, "_TOKEN_PATH", tmp_path / "token.json")
+    monkeypatch.setattr(gs, "_CREDENTIALS_PATH", tmp_path / "credentials.json")
+    monkeypatch.setattr(gs, "_CONTACTS_PATH", tmp_path / "contacts.json")
     monkeypatch.setattr(gs, "_ensure_env", lambda: None)
 
     state = {"creds": None, "built": False}

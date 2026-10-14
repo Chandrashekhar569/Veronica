@@ -26,7 +26,7 @@ def isolated_progress(tmp_path, monkeypatch):
     to data/english_progress.json. Without this fixture the tests would read
     and overwrite the user's real learning progress.
     """
-    import english_teacher as et
+    from veronica.learning import english_teacher as et
 
     progress_path = tmp_path / "english_progress.json"
     monkeypatch.setattr(et, "_DATA_DIR", tmp_path)
@@ -48,7 +48,7 @@ def frozen_today(monkeypatch):
     """
     import datetime as _dt
 
-    import english_teacher as et
+    from veronica.learning import english_teacher as et
 
     state = {"today": _dt.date(2026, 1, 15)}
 
@@ -70,7 +70,7 @@ def write_progress(isolated_progress):
     """Seed the isolated progress file with a given dict."""
 
     def _write(data):
-        import english_teacher as et
+        from veronica.learning import english_teacher as et
 
         isolated_progress.write_text(json.dumps(data), encoding="utf-8")
         et._progress = None

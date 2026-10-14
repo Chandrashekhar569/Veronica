@@ -9,11 +9,13 @@ wheels/
 # Virtual environments
 .venv
 
-# Test artifacts
+# Tool caches
 .pytest_cache/
+.ruff_cache/
 
-# Secrets & OAuth tokens
+# Secrets & OAuth tokens (credentials.json, token.json live in secrets/)
 .env
+secrets/
 credentials.json
 token.json
 
@@ -28,11 +30,20 @@ data/job_applications/
 # Job agent long-term memory (personal application notes)
 data/job_agent/
 
-# Daily YouTube Shorts (videos and run files)
+# Generated media and run logs
 data/shorts/
+data/screenshots/
+data/social_posts/
+data/topic_videos/
 
 # Content Autopilot (state, analytics snapshots, growth memory, YouTube token, story videos)
 data/autopilot/
 data/growth/
 data/youtube/
 data/story_vault/
+
+# Scratch probe output
+scratch/*.png
+scratch/*.jpg
+scratch/*.mp4
+scratch/*.log

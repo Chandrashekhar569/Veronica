@@ -4,10 +4,10 @@ import json
 
 import pytest
 
-import content_autopilot as ap
-import growth_agent as ga
-import shorts_service as ss
-import story_vault_service as sv
+from veronica.content import content_autopilot as ap
+from veronica.content import growth_agent as ga
+from veronica.content import shorts_service as ss
+from veronica.content import story_vault_service as sv
 
 
 @pytest.fixture(autouse=True)
@@ -105,7 +105,7 @@ def test_story_caption_has_brand_tag():
 
 
 def test_youtube_video_id_parsing():
-    from youtube_api import video_id_from_link
+    from veronica.integrations.youtube_api import video_id_from_link
 
     assert video_id_from_link("https://youtube.com/shorts/wBwTlcn2k0A") == "wBwTlcn2k0A"
     assert video_id_from_link("https://www.youtube.com/watch?v=wBwTlcn2k0A&t=1") == "wBwTlcn2k0A"

@@ -1,7 +1,7 @@
 /**
  * Dev-server companion for Interview Studio.
  *
- * - Starts `interview_api.py` (from the Veronica root, one level up) when the
+ * - Starts `veronica.interview.interview_api` (from the Veronica root, one level up) when the
  *   Vite dev server starts, unless something already listens on its port.
  * - Restarts it if it crashes (with backoff), and stops it when Vite exits.
  * - The browser talks to it through the same-origin `/iv-api` proxy below, so
@@ -54,14 +54,16 @@ function killTree(child: ChildProcess | null) {
   }
 }
 
+const API_MODULE = "veronica.interview.interview_api";
+
 function pythonCommand(root: string): [string, string[]] {
   const candidates = [
     path.join(root, ".venv", "Scripts", "python.exe"),
     path.join(root, ".venv", "bin", "python"),
   ];
   const venv = candidates.find((p) => existsSync(p));
-  if (venv) return [venv, ["interview_api.py"]];
-  return ["uv", ["run", "interview_api.py"]];
+  if (venv) return [venv, ["-m", API_MODULE]];
+  return ["uv", ["run", "python", "-m", API_MODULE]];
 }
 
 type Supervisor = {
@@ -93,7 +95,7 @@ export function interviewBackend(): Plugin {
 
       if (process.env["INTERVIEW_API_AUTOSTART"] === "0" || g.__interviewApi) return;
       const root = path.resolve(server.config.root, "..");
-      if (!existsSync(path.join(root, "interview_api.py"))) return;
+      if (!existsSync(path.join(root, "veronica", "interview", "interview_api.py"))) return;
       const log = (msg: string) => server.config.logger.info(`[interview-api] ${msg}`);
       const sup: Supervisor = (g.__interviewApi = { child: null, failures: 0, givenUp: false });
       let stopping = false;
@@ -123,7 +125,7 @@ export function interviewBackend(): Plugin {
           sup.failures = Date.now() - startedAt > 60_000 ? 0 : sup.failures + 1;
           if (sup.failures > 5) {
             sup.givenUp = true;
-            log(`keeps exiting (code ${code}) — run "python interview_api.py" to see why.`);
+            log(`keeps exiting (code ${code}) — run "python -m ${API_MODULE}" to see why.`);
           } else {
             log(`exited (code ${code}); the watchdog will restart it`);
           }

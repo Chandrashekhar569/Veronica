@@ -2,7 +2,8 @@
 import sys, types
 sys.path.insert(0, ".")
 from playwright.sync_api import sync_playwright
-import browser_service as bs, form_filler as ff
+from veronica.integrations import browser_service as bs
+from veronica.jobs import form_filler as ff
 
 HTML = """<form>
 <label for=n>Full Name *</label><input id=n required>

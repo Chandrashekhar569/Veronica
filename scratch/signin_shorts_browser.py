@@ -8,7 +8,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import shorts_service as s
+from veronica.content import shorts_service as s
 
 sess = s._get_browser()
 s._goto(sess, s._CHATGPT_URL)

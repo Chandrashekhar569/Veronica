@@ -199,7 +199,7 @@ function Offline({ onRetry }: { onRetry: () => void }) {
       <Power className="h-4 w-4 text-warn" />
       <span>
         Veronica isn't running, so the autopilot can't be reached. Start Veronica (<code className="hud-mono">dev.bat</code>)
-        — or just the dashboard with <code className="hud-mono">uv run content_autopilot.py</code>.
+        — or just the dashboard with <code className="hud-mono">uv run python -m veronica.content.content_autopilot</code>.
       </span>
       <Btn className="ml-auto" onClick={onRetry}>
         Retry

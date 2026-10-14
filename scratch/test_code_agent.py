@@ -4,7 +4,7 @@ from pathlib import Path
 # Add project root to sys.path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from pc_tools import propose_code_changes, apply_proposed_changes
+from veronica.tools.pc_tools import propose_code_changes, apply_proposed_changes
 
 def main():
     target_file = Path(__file__).resolve().parent / "sample_calculator.py"

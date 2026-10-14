@@ -4,7 +4,7 @@ import threading
 
 import pytest
 
-import social_post_service as sp
+from veronica.content import social_post_service as sp
 
 
 @pytest.fixture(autouse=True)
@@ -19,7 +19,7 @@ def isolated(tmp_path, monkeypatch):
     monkeypatch.setattr(sp, "post_to_facebook",
                         lambda v, t, d, f, thumb=None, page="": posted.append(("facebook", f, thumb and thumb.name))
                         or "https://fb/1")
-    import shorts_service
+    from veronica.content import shorts_service
 
     monkeypatch.setattr(shorts_service, "upload_video_to_youtube",
                         lambda v, t, d, vis, thumb=None: posted.append(("youtube", vis, thumb and thumb.name))
@@ -143,7 +143,7 @@ def test_x_text_fits_280_chars():
 
 
 def test_x_skipped_when_no_link_was_captured(isolated, video, monkeypatch):
-    import shorts_service
+    from veronica.content import shorts_service
 
     monkeypatch.setattr(shorts_service, "upload_video_to_youtube",
                         lambda *a, **kw: "uploaded (link not captured)")

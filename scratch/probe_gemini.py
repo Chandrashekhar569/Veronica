@@ -2,7 +2,7 @@
 import json, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import shorts_service as s
+from veronica.content import shorts_service as s
 sess = s._get_browser()
 try:
     s._goto(sess, "https://gemini.google.com/app")

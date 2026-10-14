@@ -9,7 +9,7 @@ curl-pipe-shell pattern that could never actually match).
 
 import pytest
 
-import pc_tools
+from veronica.tools import pc_tools
 
 
 # ---------------------------------------------------------------------------

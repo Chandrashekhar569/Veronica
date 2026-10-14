@@ -10,7 +10,7 @@ import json
 
 import pytest
 
-import english_teacher as et
+from veronica.learning import english_teacher as et
 
 
 # ---------------------------------------------------------------------------

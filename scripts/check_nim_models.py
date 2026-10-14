@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import os
 
-from hf_service import _ensure_env
+from veronica.integrations.hf_service import _ensure_env
 
 _ensure_env()
 

@@ -1,5 +1,5 @@
 /**
- * Client for the Interview Studio API (interview_api.py).
+ * Client for the Interview Studio API (veronica/interview/interview_api.py).
  *
  * Requests go to the same-origin `/iv-api` path, which the Vite dev server
  * proxies to the Python API and keeps running (see UI/interview-backend.ts).

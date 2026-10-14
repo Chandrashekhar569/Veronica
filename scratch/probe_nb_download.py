@@ -1,7 +1,7 @@
 """Read-only probe: open a saved notebook in the Shorts Edge profile and dump the Studio panel's video items."""
 import json, sys, time
 sys.path.insert(0, r"D:\Veronica")
-import shorts_service as ss
+from veronica.content import shorts_service as ss
 
 slug = sys.argv[1]
 url = ss._progress(slug)["notebook_url"]

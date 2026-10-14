@@ -4,9 +4,9 @@ import json
 
 import pytest
 
-import shorts_service as ss
-import social_post_service as sp
-import topic_video_service as tv
+from veronica.content import shorts_service as ss
+from veronica.content import social_post_service as sp
+from veronica.content import topic_video_service as tv
 
 LESSON = {"title": "SQL INNER JOIN", "hook": "How do two tables talk?", "idea": "JOIN matches rows.",
           "steps": ["Pick tables", "Match keys"], "example": "SELECT * FROM a JOIN b ON a.id = b.id;",

@@ -1,6 +1,6 @@
 import pytest
 
-import web_tools
+from veronica.integrations import web_tools
 
 
 @pytest.fixture(autouse=True)

@@ -6,7 +6,7 @@ import urllib.request
 
 import pytest
 
-import interview_studio as studio
+from veronica.interview import interview_studio as studio
 
 
 @pytest.fixture
@@ -164,7 +164,7 @@ def test_session_ids_are_validated(sandbox):
 
 
 def test_http_api_roundtrip(sandbox):
-    import interview_api
+    from veronica.interview import interview_api
 
     server = interview_api.make_server(port=0)
     threading.Thread(target=server.serve_forever, daemon=True).start()
@@ -340,7 +340,7 @@ def test_groq_wait_parsing_handles_minutes(monkeypatch):
                     return type("R", (), {"choices": [type("C", (), {"message": type(
                         "M", (), {"content": "ok"})()})()]})()
 
-    import llm_router
+    from veronica.core import llm_router
     monkeypatch.setattr(llm_router, "get_groq_client", lambda: Client)
     monkeypatch.setattr(studio.time, "sleep", slept.append)
     assert studio._groq_chat("p", "", 100, 0.2) == "ok" and slept == [4.0]

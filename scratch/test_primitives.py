@@ -1,6 +1,6 @@
 import json, sys
 sys.path.insert(0, ".")
-import browser_service as b
+from veronica.integrations import browser_service as b
 from pathlib import Path
 url = Path("scratch/browser_test_page.html").resolve().as_uri()
 s = b._get_session()

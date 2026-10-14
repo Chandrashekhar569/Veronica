@@ -1,7 +1,7 @@
 [project]
 name = "veronica"
 version = "0.1.0"
-description = "Add your description here"
+description = "Voice-first personal AI assistant with a React HUD"
 readme = "README.md"
 # Upper bound is real, not cautious: langchain-core imports `pydantic.v1`,
 # whose V1 compatibility shim does not work on Python 3.14+ and warns at

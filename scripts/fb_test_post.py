@@ -22,7 +22,7 @@ import os
 
 import requests
 
-from hf_service import _ensure_env
+from veronica.integrations.hf_service import _ensure_env
 
 _ensure_env()
 

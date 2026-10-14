@@ -2,7 +2,7 @@
 import sys, time
 from pathlib import Path
 sys.path.insert(0, r"D:\Veronica")
-import shorts_service as ss
+from veronica.content import shorts_service as ss
 
 slug = sys.argv[1]
 url = ss._progress(slug)["notebook_url"]

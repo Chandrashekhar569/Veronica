@@ -10,8 +10,8 @@ import json
 
 import pytest
 
-import english_teacher as et
-import teacher_agents as ta
+from veronica.learning import english_teacher as et
+from veronica.learning import teacher_agents as ta
 
 
 @pytest.fixture

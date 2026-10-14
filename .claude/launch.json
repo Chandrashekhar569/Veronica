@@ -28,7 +28,8 @@
       "name": "interview-api",
       "runtimeExecutable": ".venv/Scripts/python.exe",
       "runtimeArgs": [
-        "interview_api.py"
+        "-m",
+        "veronica.interview.interview_api"
       ],
       "port": 8770
     },
@@ -36,7 +37,8 @@
       "name": "autopilot-api",
       "runtimeExecutable": ".venv/Scripts/python.exe",
       "runtimeArgs": [
-        "content_autopilot.py"
+        "-m",
+        "veronica.content.content_autopilot"
       ],
       "port": 8771
     }

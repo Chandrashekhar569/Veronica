@@ -4,7 +4,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-import browser_service as bs
+from veronica.integrations import browser_service as bs
 from playwright.sync_api import sync_playwright
 
 ME = ["Chandrashekhar Chaudhari", "Chandrashekhar"]

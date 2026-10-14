@@ -1,4 +1,4 @@
-/** Content Autopilot API (content_autopilot.py, proxied as /ap-api by the Vite dev server). */
+/** Content Autopilot API (veronica/content/content_autopilot.py, proxied as /ap-api by the Vite dev server). */
 
 export type StepStatus =
   | "running"

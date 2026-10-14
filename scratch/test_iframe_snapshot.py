@@ -1,6 +1,6 @@
 """Headless check: snapshot, find, hit-test and focus work inside iframes."""
 from playwright.sync_api import sync_playwright
-import browser_service as bs
+from veronica.integrations import browser_service as bs
 
 FORM = ("<form><label>First name <input id=fn></label>"
         "<label>Email <input id=em type=email></label>"

@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from youtube_api import authorize, channel_report  # noqa: E402
+from veronica.integrations.youtube_api import authorize, channel_report  # noqa: E402
 
 if __name__ == "__main__":
     print("Saved:", authorize())

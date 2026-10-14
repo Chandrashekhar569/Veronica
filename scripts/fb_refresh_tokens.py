@@ -32,7 +32,7 @@ def _err(r: requests.Response) -> str:
 
 
 def main() -> int:
-    from hf_service import _ensure_env
+    from veronica.integrations.hf_service import _ensure_env
 
     _ensure_env()
     version = os.getenv("FB_GRAPH_VERSION", "v26.0").strip()

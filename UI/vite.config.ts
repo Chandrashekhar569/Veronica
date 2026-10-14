@@ -7,7 +7,7 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 import { interviewApiProxy, interviewBackend } from "./interview-backend";
 
-// Content Autopilot: runs inside Veronica (main.py) on 127.0.0.1:8771.
+// Content Autopilot: runs inside Veronica (python -m veronica) on 127.0.0.1:8771.
 const autopilotApiProxy = {
   "/ap-api": {
     target: `http://127.0.0.1:${Number(process.env["AUTOPILOT_API_PORT"] ?? 8771)}`,

@@ -36,7 +36,7 @@ Run the backend as usual:
 
 ```bash
 cd Veronica
-python main.py
+uv run python -m veronica
 ```
 
 The two processes are independent; they talk over a WebSocket.

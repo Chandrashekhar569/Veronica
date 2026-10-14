@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import browser_service as bs
+from veronica.integrations import browser_service as bs
 from playwright.sync_api import sync_playwright
 from test_browser_upgrade import LINKEDIN_LIKE
 

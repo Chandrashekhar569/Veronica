@@ -11,7 +11,7 @@ if not exist ".venv" (
 )
 
 echo [SYS] Launching Veronica Voice AI Backend...
-start "Veronica Backend" cmd /k "uv run main.py"
+start "Veronica Backend" cmd /k "uv run python -m veronica"
 
 echo [SYS] Launching Veronica HUD UI Frontend...
 start "Veronica HUD UI" cmd /c "cd UI && cmd /c npm run dev"
